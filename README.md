@@ -43,7 +43,7 @@ The main challenge was transferring vibration from the motor to the brush head w
 | Power source | 3 x AAA in series | 3 x AAA, replaceable | Met |
 | Handheld size | Compact and comfortable | Fits in one hand, but uncomfortable when brushing the top teeth | Partly met |
 | Brush compatibility | Replaceable manual toothbrush | Holds the test brush, but the brush can turn. Other brushes were not tested | Partly met |
-| Vibration level | Safe and comfortable | Vibration strength was qualitatively measured and felt similar to Philips Sonicare 4100 | Partly met |
+| Vibration level | Safe and comfortable | Not measured. By feel, similar to Philips Sonicare 4100. Safety was not tested | Partly met |
 
 ## Concept Selection
 
@@ -110,11 +110,11 @@ The frequency dropped in each trial. Falling battery voltage or motor warm-up co
 
 The motor drew **30 mA**, which is below its 70 mA maximum rated current. Using the nominal battery voltage, the power is:
 
-P = VI = 4.5 * 0.030 = 0.135 W
+P = VI = 4.5 V * 0.030 A = 0.135 W
 
 Assuming a typical alkaline AAA capacity of 1,000 mAh, the estimated run time is:
 
-t = 1000 mAh \ 30 mA = 33 hours
+t = 1000 mAh / 30 mA = 33 hours
 
 That is over a year of brushing at four minutes per day. This is a calculated estimate, not a tested result, and real run time would likely be shorter as the battery voltage drops.
 
@@ -133,7 +133,7 @@ That is over a year of brushing at four minutes per day. This is a calculated es
 | Version 1 | First full case | Parts interfered, lid clips broke, link bar and battery did not fit |
 | Version 2 | Larger case, new lid, wider brush hole and battery contact | Lid clips broke again, hatch and link bar still too tight |
 | Version 3 | Thicker lid, more hatch and link bar clearance | Link bar could not be installed, and the main body vibrated too much |
-| Version 4 | Shorter walls around the link bar, small pillars to reduce contact | Everything fit and the mechanism is working. There is still small amount of vibration being lost to the case |
+| Version 4 | Shorter walls around the link bar, small pillars to reduce contact | First version where all parts fit. The brush head vibrated at an average of 294 Hz, but the case was still noisy and also vibrated |
 
 The full record is in the [iteration log](testing/iteration-log.md).
 
@@ -154,8 +154,6 @@ I stopped at Version 4 because it met the main goal of vibrating a manual toothb
 If I repeated the testing, I would also use an accelerometer on the case and the brush head to measure how much vibration each one receives.
 
 ## Lessons Learned
-
-<!-- EDIT THIS SECTION: rewrite these in your own words so they match your real experience. -->
 
 1. **Having space for a part does not mean it can be assembled.** In Version 3 there was room for the link bar in its final position, but the walls around it blocked it from getting there. I now think about the assembly path as well as the final fit.
 2. **Printed parts need planned clearance.** Tight fits caused problems with the link bar, hatch, brush hole and batteries. Printing a small test piece first would have been faster than reprinting the whole case.
