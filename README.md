@@ -180,7 +180,7 @@ If I repeated the testing, I would also use an accelerometer on the case and the
 
 | Folder | Contents |
 |---|---|
-| `Version 1` to `Version 4` | STL files for the main body, back lid and link bar |
+| `Version 1` to `Version 4` | STL files for the main body, back lid and link bar. `Version 4` also has STEP files |
 | `Electrical Diagram` | Circuit diagram |
 | `ETC Media` | Photos of the final version |
 | `testing` | Iteration log and test results |
