@@ -1,5 +1,8 @@
 # Electric Toothbrush Converter
 
+**By:** Teerth Patel, Engineering student, University of Saskatchewan
+**Tools:** Onshape (CAD and drawings), 3D printing in PLA, phyphox (vibration testing), multimeter, Soldering iron and Hot glue gun (Simple wire connections)
+
 A 3D-printed, battery-powered handle that turns a standard manual toothbrush into a vibrating electric one. I designed, printed and assembled four versions, then measured the final one.
 
 <img src="ETC%20Media/ETC%20%28Final%20with%20everything%29.jpeg" alt="Final converter with a manual toothbrush installed" width="420">
@@ -124,7 +127,7 @@ P = VI = 4.5 V * 0.030 A = 0.135 W
 
 Assuming a typical alkaline AAA capacity of 1,000 mAh, the estimated run time is:
 
-t = 1000 mAh / 30 mA = 33 hours
+t = 1000 mAh / 30 mA ≈ 33 hours
 
 That is over a year of brushing at four minutes per day. This is a calculated estimate, not a tested result, and real run time would likely be shorter as the battery voltage drops.
 
@@ -165,12 +168,13 @@ If I repeated the testing, I would also use an accelerometer on the case and the
 
 ## Lessons Learned
 
-1. **Having space for a part does not mean it can be assembled.** In Version 3 there was room for the link bar in its final position, but the walls around it blocked it from getting there. I now think about the assembly path as well as the final fit.
+1. **Having space for a part does not mean it can be assembled.** In Version 3 there was room for the link bar in its final position, but the walls around it blocked it from getting there. I have now become more cognizant about the assembly path as well as the final fit.
 2. **Printed parts need planned clearance.** Tight fits caused problems with the link bar, hatch, brush hole and batteries. Printing a small test piece first would have been faster than reprinting the whole case.
 3. **Thin printed clips break easily.** The lid clips failed in both Version 1 and Version 2. A clip needs enough thickness, room to flex and a suitable print direction.
 4. **Vibration travels through every rigid connection.** The link bar carried vibration to the brush, but its mount carried it into the case too. Isolation should be part of the design from the beginning.
 5. **Choose components before finalizing the case.** The switch was too large for the space and ended up touching the motor.
 6. **Measure early.** I judged the first versions by feel. Measuring speed and vibration for every version would have shown which changes actually helped.
+7. **The manufacturing process shapes the design.** The hatch and main body are printed together as a print-in-place hinge, so the hinge needs no pin or assembly. This only works because 3D printing can build two interlocked parts with a gap between them. Injection moulding or machining would need separate parts and a hinge pin, so the hinge would have to be redesigned.
 
 ## Photos
 
