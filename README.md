@@ -70,7 +70,8 @@ The vibration motor presses into one end of a printed link bar, and the toothbru
 |---|---|
 | Main body | Holds the brush, batteries, motor and link bar. A hinged hatch opens to insert the brush |
 | Back lid | Gives access to the batteries, motor and wiring, and holds the switch |
-| Link bar | Connects the motor to the toothbrush |
+| Link bar | Connects the motor to the toothbrush. See the [dimensioned link bar drawing](Drawings/ETC-V4-01%20Link%20Bar.pdf). |
+
 
 All parts were printed in PLA. The motor is held by a press fit.
 
@@ -184,6 +185,7 @@ If I repeated the testing, I would also use an accelerometer on the case and the
 | `Electrical Diagram` | Circuit diagram |
 | `ETC Media` | Photos of the final version |
 | `testing` | Iteration log and test results |
+| `Drawings` | Dimensioned drawing of the Version 4 link bar (PDF) |
 
 ## License
 
