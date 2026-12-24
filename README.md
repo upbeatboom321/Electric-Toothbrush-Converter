@@ -16,6 +16,15 @@ A 3D-printed, battery-powered handle that turns a standard manual toothbrush int
 
 The brush head vibrates well, but the design has clear weaknesses in noise, vibration isolation and grip comfort. These are covered in the [Design Review](#design-review).
 
+## Demo
+
+Version 4 switching on, running and switching off. The sound was amplified so the motor can be heard.
+
+
+https://github.com/user-attachments/assets/60412f55-5d1f-4ce2-b221-8d5423d492f4
+
+
+
 ## Contents
 
 - [Problem Statement](#problem-statement)
